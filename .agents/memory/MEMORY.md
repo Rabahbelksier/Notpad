@@ -1,0 +1,1 @@
+- [expo-file-system v19 legacy API](expo-file-system-v19.md) — cacheDirectory & EncodingType moved to expo-file-system/legacy in v19; import from there, not the main package.
