@@ -220,6 +220,8 @@ export const RichNoteEditor = forwardRef<RichNoteEditorHandle, Props>(
       outline: 'none',
       whiteSpace: 'pre-wrap',
       overflowWrap: 'anywhere',
+      textAlign: 'start',
+      unicodeBidi: 'plaintext',
       color,
       fontSize,
       fontWeight: fontWeight === 'bold' ? 'bold' : 'normal',
@@ -230,6 +232,7 @@ export const RichNoteEditor = forwardRef<RichNoteEditorHandle, Props>(
       <EditableDiv
         ref={editorRef}
         contentEditable
+        dir="auto"
         suppressContentEditableWarning
         spellCheck
         onInput={() => {

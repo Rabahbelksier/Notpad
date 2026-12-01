@@ -252,6 +252,8 @@ export default function NoteEditorScreen() {
               color: colors.foreground,
               fontFamily: 'Inter_700Bold',
               borderBottomColor: colors.border,
+              writingDirection: 'auto',
+              textAlign: 'auto',
             },
           ]}
           placeholder="Title"

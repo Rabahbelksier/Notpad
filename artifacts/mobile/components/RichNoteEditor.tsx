@@ -46,13 +46,13 @@ function createEditorDocument(
     * { box-sizing: border-box; }
     html, body { margin: 0; padding: 0; background: transparent; }
     body { color: ${safeColor}; font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: ${safeFontSize}px; line-height: 1.65; }
-    #editor { min-height: 300px; outline: none; overflow-wrap: anywhere; white-space: pre-wrap; font-weight: ${fontWeight === 'bold' ? 700 : 400}; }
+    #editor { min-height: 300px; outline: none; overflow-wrap: anywhere; white-space: pre-wrap; text-align: start; unicode-bidi: plaintext; font-weight: ${fontWeight === 'bold' ? 700 : 400}; }
     #editor img { max-width: 100%; height: auto; }
     #editor table { max-width: 100%; border-collapse: collapse; }
   </style>
 </head>
 <body>
-  <div id="editor" contenteditable="true" spellcheck="true"></div>
+  <div id="editor" contenteditable="true" dir="auto" spellcheck="true"></div>
   <script>
     (function () {
       var editor = document.getElementById('editor');
